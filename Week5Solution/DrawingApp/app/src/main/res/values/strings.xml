@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Drawing Application</string>
+    <string name="normal">Normal</string>
+    <string name="emboss">Emboss</string>
+    <string name="blur">Blur</string>
+    <string name="clear">Clear</string>
+    <string name="color">color</string>
+    <string name="thiner_brush">Thiner Brush</string>
+    <string name="toggle_color">Toggle Color</string>
+    <string name="toggle_brush">Toggle Brush</string>
+</resources>
